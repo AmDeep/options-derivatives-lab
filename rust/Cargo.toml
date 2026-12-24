@@ -1,0 +1,16 @@
+[package]
+name = "options-derivatives-lab"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Original educational derivatives models and reproducible local simulations"
+
+[lib]
+name = "derivatives_lab"
+path = "src/lib.rs"
+
+[[bin]]
+name = "derivatives-lab"
+path = "src/main.rs"
+
+[dependencies]
